@@ -1,3 +1,7 @@
+## Troubleshooting cases
+
+- [LACP Interoperability Issue Between Huawei CE12800 and Cisco ASR 9010](./layer3/lacp/lacp-huawei-cisco-interoperability.md)
+
 ```
 # Network Troubleshooting
 
