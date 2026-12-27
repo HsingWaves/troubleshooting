@@ -1,6 +1,8 @@
 ## Troubleshooting cases
 
 - [LACP Interoperability Issue Between Huawei CE12800 and Cisco ASR 9010](./layer3/lacp/lacp-huawei-cisco-interoperability.md)
+- [Extremely Slow Upload Speed — NIC Offloading and Endpoint Issues](./07-network-performance/slow-upload-nic-offloading.md)
+- [Slow WAN File Transfer — TCP Window and Buffer Limitations](./07-network-performance/slow-wan-file-transfer.md)
 
 ```
 # Network Troubleshooting
